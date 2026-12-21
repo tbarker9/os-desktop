@@ -12,7 +12,7 @@ COPY system_files /system_files
 # Those merges double as repository activity, which is what stops GitHub
 # disabling the scheduled build after 60 days of inactivity. Do not hand-edit;
 # let Renovate move it.
-FROM ghcr.io/ublue-os/bazzite:stable@sha256:c26449834016a830bd5531fdb96b100d709752b180012d941569bf778593a27f
+FROM ghcr.io/ublue-os/bazzite:stable@sha256:f4657136464032661431b24559223ad54e7a1f5181ab5c8718eae0a55259f94c
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:testing
 # FROM ghcr.io/ublue-os/aurora:stable
